@@ -66,7 +66,7 @@ class MainActivity : Activity() {
             setHintTextColor(Color.GRAY)
             setTextColor(Color.WHITE)
             textSize = 15f
-            singleLine = true
+            setSingleLine(true)
             setPadding(16, 12, 16, 12)
             setBackgroundColor(Color.rgb(35, 41, 68))
             setText(prefs.getString("server", "") ?: "")
